@@ -88,6 +88,7 @@
 <tr><td><strong>Hlášení z lesa:</strong> oblast zhruba 36 km², den, stav (rostlo, slabě, nerostlo).</td><td>Komunitní přehled růstu hub.</td><td>Plnění smlouvy</td></tr>
 <tr><td><strong>Houbaři kolem mě:</strong> oblast zhruba 36 km² a čas posledního signálu.</td><td>Zobrazení počtu houbařů v oblasti a upozornění.</td><td>Souhlas, čl. 6 odst. 1 písm. a) GDPR</td></tr>
 <tr><td><strong>Komunita:</strong> příspěvky, fotky, komentáře, reakce, dotazy, odpovědi, recepty, oblast autora příspěvku.</td><td>Sdílení s ostatními uživateli.</td><td>Plnění smlouvy</td></tr>
+<tr><td><strong>Soukromé zprávy:</strong> text zpráv mezi dvěma uživateli, čas odeslání a přečtení, stav konverzace (čeká, přijata, ignorována) a reakce na zprávy.</td><td>Doručení zpráv mezi uživateli.</td><td>Plnění smlouvy, čl. 6 odst. 1 písm. b) GDPR</td></tr>
 <tr><td><strong>Body a aktivita:</strong> body, odznaky, výsledky kvízů, viděné druhy, stav předplatného Houbař+.</td><td>Herní prvky, žebříček, odemčení funkcí.</td><td>Plnění smlouvy</td></tr>
 <tr><td><strong>Poznávač a sbírka fotek:</strong> fotky, výsledky, tvoje hodnocení návrhů, číselný otisk fotky (embedding) a záznam o souhlasu (čas, verze aplikace, otisk znění).</td><td>Orientační tip druhu a zlepšování rozpoznávání hub.</td><td>Souhlas</td></tr>
 <tr><td><strong>Upozornění:</strong> token zařízení pro push upozornění.</td><td>Doručení upozornění, která jsi povolil.</td><td>Souhlas</td></tr>
@@ -125,6 +126,7 @@
 <li>Tvůj veřejný profil: přehled aktivity, odznaky a schválené nálezy podle tvého nastavení.</li>
 <li>Příspěvky, komentáře, reakce, dotazy a odpovědi. Z oblasti autora se u příspěvku ukáže nejvýš kraj.</li>
 <li>Recepty až po schválení správcem.</li>
+<li>Soukromé zprávy vidíš jen ty a druhá strana konverzace. Psát smějí členové Houbaře+ a konverzaci musí druhá strana nejdřív přijmout. Zprávy od ostatních můžeš vypnout, konverzaci ignorovat a uživatele zablokovat. Pokud konverzaci nahlásíš, uvidí posledních 30 zpráv z ní správce aplikace.</li>
 </ul>
 <p>Veřejně sdílený obsah si mohou ostatní prohlédnout a uložit, proto do něj nedávej cizí ani citlivé osobní údaje.</p>
 
@@ -181,6 +183,7 @@
 <li>Fotky ve sbírce a údaje založené na souhlasu uchováváme do odvolání souhlasu a vyřízení žádosti o smazání, nebo do smazání účtu.</li>
 <li>Po smazání účtu mizí jeho data z provozní databáze a úložiště, kromě příspěvků v komunitě, které zůstávají anonymně (viz část 12). Kopie v zálohách databáze zaniknou nejpozději do 30 dnů.</li>
 <li>Záznamy o moderaci, které jsou potřebné k ochraně práv a bezpečnosti, můžeme uchovat i po smazání účtu, ale bez vazby na tvůj účet.</li>
+<li>Soukromé zprávy uchováváme po dobu existence účtu, při smazání účtu se smažou. Snímek nahlášené konverzace uchováváme po dobu, kterou potřebujeme k vyřízení nahlášení a k ochraně práv a bezpečnosti, i po smazání účtu, ale bez vazby na tvůj účet.</li>
 <li>E-mailovou komunikaci uchováváme po dobu nezbytnou k jejímu vyřízení a k doložení vyřízení žádosti.</li>
 <li>Technické záznamy a údaje u samostatných správců se řídí jejich zásadami. OpenMeteo uvádí mazání svých záznamů po 90 dnech.</li>
 </ul>
@@ -212,7 +215,7 @@
 </ul>
 
 <h2 id="zabezpeceni">14. Zabezpečení</h2>
-<p>Komunikace se servery je šifrovaná. Pravidla přístupu v databázi omezují, co může který uživatel číst. Přístup ke správě aplikace vyžaduje dvoufázové ověření. Žádný systém však není zcela bezpečný. Pokud dojde k úniku, který ohrožuje tvoje práva, budeme postupovat podle GDPR a informujeme úřad i tebe.</p>
+<p>Komunikace se servery je šifrovaná. Text soukromých zpráv je na serveru uložen šifrovaně. Nejde o koncové šifrování: šifrovací klíč má provozovatel aplikace. Zprávy běžně nečteme, přečíst je můžeme jen u konverzace, kterou někdo nahlásí kvůli porušení pravidel. Upozornění na novou zprávu neobsahuje její text. Pravidla přístupu v databázi omezují, co může který uživatel číst. Přístup ke správě aplikace vyžaduje dvoufázové ověření. Žádný systém však není zcela bezpečný. Pokud dojde k úniku, který ohrožuje tvoje práva, budeme postupovat podle GDPR a informujeme úřad i tebe.</p>
 
 <h2 id="deti">15. Věková hranice</h2>
 <p>Aplikace je určena osobám od 16 let. Vědomě neshromažďujeme údaje mladších osob. Pokud zjistíme, že jsme je získali, smažeme je. Pokud máš za to, že nám údaje poskytlo dítě, napiš nám.</p>
